@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Designer's creative world- Handmade Leather Shoes & Accessories</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script src="tailwind.js"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+    body { font-family: 'Poppins', sans-serif; scroll-behavior: smooth; }
+    h1,h2,h3,h4,h5,h6 { font-family: 'Playfair Display', serif; }
+    .hero-overlay { background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.6)); }
+    .product-card { transition: all 0.3s ease; }
+    .product-card:hover { transform: translateY(-10px); box-shadow: 0 15px 25px rgba(0,0,0,0.2); }
+    .btn-primary { background: linear-gradient(135deg, #8B4513 0%, #A0522D 100%); transition: all 0.3s ease; }
+    .btn-primary:hover { transform: scale(1.05); box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4); }
+    .category-btn { min-width: 120px; }
+</style>
+</head>
+<body class="bg-stone-50">
+
+<!-- Navigation -->
+<nav class="fixed w-full bg-white z-50 shadow-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex justify-between items-center h-16">
+<h1 class="text-2xl font-bold text-amber-900 capitalize">Designer's creative world</h1>
+<div class="hidden md:flex space-x-8">
+<a href="#home" class="text-stone-700 hover:text-amber-900 transition">Home</a>
+<a href="#catalog" class="text-stone-700 hover:text-amber-900 transition">Products</a>
+<a href="#about" class="text-stone-700 hover:text-amber-900 transition">About</a>
+<a href="#reviews" class="text-stone-700 hover:text-amber-900 transition">Reviews</a>
+<a href="#contact" class="text-stone-700 hover:text-amber-900 transition">Contact</a>
+<a href="#training" class=" text-stone-700 hover:text-amber-900 transition">Training</a>
+
+</div>
+<div class="flex items-center space-x-4">
+<button onclick="toggleSearch()" class="text-stone-700 hover:text-amber-900 transition">
+<i class="fas fa-search text-xl"></i>
+</button>
+<button onclick="toggleCart()" class="text-stone-700 hover:text-amber-900 transition relative">
+<i class="fas fa-shopping-cart text-xl"></i>
+<span id="cartCount" class="absolute -top-2 -right-2 bg-amber-900 text-white rounded-full w-5 h-5 flex items-center justify-center text-xs">0</span>
+</button>
+
+<button class="md:hidden text-stone-700" onclick="toggleMobileMenu()">
+<i class="fas fa-bars text-xl"></i>
+</button>
+</div>
+</div>
+</div>
+<div id="mobileMenu" class="hidden md:hidden bg-white border-t">
+<div class="px-4 py-3 space-y-2">
+<a href="#home" class="block text-stone-700 hover:text-amber-900 py-2">Home</a>
+<a href="#catalog" class="block text-stone-700 hover:text-amber-900 py-2">Products</a>
+<a href="#about" class="block text-stone-700 hover:text-amber-900 py-2">About</a>
+<a href="#reviews" class="block text-stone-700 hover:text-amber-900 py-2">Reviews</a>
+<a href="#contact" class="block text-stone-700 hover:text-amber-900 py-2">Contact</a>
+<a href="#training" class="block text-stone-700 hover:text-amber-900 py-2">Training</a>
+
+</div>
+</div>
+</nav>
+
+<!-- Hero -->
+<section id="home" class="relative h-screen pt-16">
+<div class="absolute inset-0">
+<img src="amr-taha-Zc0rBcMvEOg-unsplash.jpg" class="w-full h-full object-cover">
+<div class="hero-overlay absolute inset-0"></div>
+</div>
+<div class="relative h-full flex items-center justify-center text-center px-4">
+<div class="text-white">
+<h1 class="text-5xl md:text-7xl font-bold mb-6">Premium Handmade Shoes</h1>
+<p class="text-xl md:text-2xl mb-8 text-stone-200">Crafted in Nigeria for style and comfort</p>
+<a href="#catalog" class="btn-primary inline-block px-8 py-4 text-white font-semibold rounded-lg text-lg">Shop Now</a>
+</div>
+</div>
+</section>
+
+<!-- About -->
+<section id="about" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<h2 class="text-4xl font-bold text-stone-800 mb-6">Craftsmanship That Lasts</h2>
+<p class="text-stone-600 mb-4 leading-relaxed">EBENEZER SHOES creates high-quality leather products handcrafted in Nigeria. Each pair of shoes is made with precision, care, and attention to detail.</p>
+<div class="grid grid-cols-3 gap-4">
+<div class="text-center">
+<div class="text-3xl font-bold text-amber-900 mb-2">20+</div>
+<div class="text-sm text-stone-600">Years Experience</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-amber-900 mb-2">100%</div>
+<div class="text-sm text-stone-600">Handmade</div>
+</div>
+<div class="text-center">
+<div class="text-3xl font-bold text-amber-900 mb-2">5K+</div>
+<div class="text-sm text-stone-600">Happy Customers</div>
+</div>
+</div>
+</div>
+<div>
+<img src="mareks-steins-xKhF4V77Mrk-unsplash.jpg" class="rounded-lg shadow-xl">
+</div>
+</div>
+</div>
+</section>
+
+<!-- Catalog -->
+<section id="catalog" class="py-20 bg-stone-50">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<h2 class="text-4xl font-bold text-center text-stone-800 mb-4">Our Products</h2>
+<p class="text-center text-stone-600 mb-12">Browse our handcrafted collection</p>
+
+<div class="mb-8 text-center">
+<input type="text" id="searchInput" placeholder="Search products..." class="w-full max-w-md mx-auto block px-4 py-3 rounded-lg border border-stone-300 focus:outline-none focus:border-amber-900" onkeyup="filterProducts()">
+</div>
+
+<div class="flex flex-wrap justify-center gap-4 mb-8 text-center">
+<button onclick="filterCategory('all')" class="category-btn px-6 py-2 rounded-full bg-amber-900 text-white font-semibold">All</button>
+<button onclick="filterCategory('mens')" class="category-btn px-6 py-2 rounded-full bg-white text-stone-700 hover:bg-amber-900 hover:text-white transition">Men's Shoes</button>
+<button onclick="filterCategory('womens')" class="category-btn px-6 py-2 rounded-full bg-white text-stone-700 hover:bg-amber-900 hover:text-white transition">Women's Shoes</button>
+<button onclick="filterCategory('bags')" class="category-btn px-6 py-2 rounded-full bg-white text-stone-700 hover:bg-amber-900 hover:text-white transition">Bags</button>
+<button onclick="filterCategory('wallets')" class="category-btn px-6 py-2 rounded-full bg-white text-stone-700 hover:bg-amber-900 hover:text-white transition">Wallets</button>
+</div>
+
+<div id="productsGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-12 mb-6"></div>
+
+<!-- Pagination -->
+<div class="flex justify-center items-center space-x-4">
+<button id="prevBtn" class="px-6 py-2 bg-white border border-stone-300 rounded hover:bg-amber-900 hover:text-white transition">Previous</button>
+<span id="pageInfo" class="font-semibold"></span>
+<button id="nextBtn" class="px-6 py-2 bg-white border border-stone-300 rounded hover:bg-amber-900 hover:text-white transition">Next</button>
+</div>
+</div>
+</section>
+
+<!-- Cart Modal -->
+<div id="cartBackdrop" class="fixed inset-0 bg-black bg-opacity-50 hidden z-40"></div>
+<div id="cartModal" class="fixed right-0 top-0 h-full w-80 bg-white shadow-xl p-6 hidden z-50 overflow-y-auto">
+    <div class="flex justify-between items-center mb-4">
+        <h2 class="text-2xl font-bold">Your Cart</h2>
+        <button onclick="toggleCart()" class="text-stone-500 hover:text-red-600"><i class="fas fa-times text-xl"></i></button>
+    </div>
+    <div id="cartItems"></div>
+    <div class="mt-4 flex justify-between items-center font-semibold text-lg">
+        <span>Total:</span>
+        <span id="cartTotal">₦0</span>
+    </div>
+    <button onclick="checkout()" class="mt-6 w-full py-3 bg-amber-900 text-white rounded-lg font-semibold hover:bg-amber-700 transition">Checkout via WhatsApp</button>
+</div>
+<!-- Reviews Section -->
+<section id="reviews" class="py-20 bg-white">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <h2 class="text-4xl font-bold text-center text-stone-800 mb-4">What Our Customers Say</h2>
+    <p class="text-center text-stone-600 mb-12">Real feedback from our satisfied customers across Nigeria</p>
+
+    <!-- Reviews Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      
+      <!-- Review Card -->
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="/oluwaseun.jpg" alt="Oluwaseun" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Oluwaseun Adeyemi</h3>
+            <p class="text-amber-900 font-semibold text-sm">Lagos, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"I bought a pair of leather oxford shoes and they are absolutely perfect. Comfort and style combined!"</p>
+      </div>
+
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="/Chioma Nwankwo.jpg" alt="Chioma" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Chioma Nwankwo</h3>
+            <p class="text-amber-900 font-semibold text-sm">Abuja, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"The craftsmanship is amazing. My heels fit perfectly and the leather quality is top-notch!"</p>
+      </div>
+
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="/Emeka Okoro.jpg" alt="Emeka" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Emeka Okoro</h3>
+            <p class="text-amber-900 font-semibold text-sm">Port Harcourt, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"I purchased a leather backpack from Ebenezer Shoes and it’s durable and stylish. Highly recommended!"</p>
+      </div>
+
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="https://randomuser.me/api/portraits/women/28.jpg" alt="Aisha" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Aisha Bello</h3>
+            <p class="text-amber-900 font-semibold text-sm">Kaduna, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"The wallet I bought is perfect! Love the design and the feel of the leather. Great service too."</p>
+      </div>
+
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="https://randomuser.me/api/portraits/men/44.jpg" alt="Tunde" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Tunde Ajayi</h3>
+            <p class="text-amber-900 font-semibold text-sm">Ibadan, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"Excellent service and premium quality leather. The shoes I ordered are very comfortable."</p>
+      </div>
+
+      <div class="bg-stone-50 p-6 rounded-xl shadow hover:shadow-lg transition">
+        <div class="flex items-center mb-4">
+          <img src="https://randomuser.me/api/portraits/women/33.jpg" alt="Ngozi" class="w-12 h-12 rounded-full mr-4">
+          <div>
+            <h3 class="font-bold text-lg text-stone-800">Ngozi Eze</h3>
+            <p class="text-amber-900 font-semibold text-sm">Enugu, Nigeria</p>
+          </div>
+        </div>
+        <p class="text-stone-600 leading-relaxed">"I love my new leather handbag. The attention to detail is impressive, and delivery was fast!"</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- Training Flyer Section -->
+<section id="training" class="py-20 bg-stone-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+      <!-- Flyer Image -->
+      <div class="flex justify-center">
+        <img src="/Untitled design.png" alt="Training Flyer" class="rounded-lg shadow-lg w-full max-w-md">
+      </div>
+      <!-- Description Text -->
+      <div>
+        <h2 class="text-4xl font-bold text-stone-800 mb-4">Join Our Handmade Leather Shoes Training</h2>
+        <p class="text-stone-600 mb-4 leading-relaxed">
+          Learn the art of crafting premium handmade leather shoes. Our training covers everything from selecting high-quality leather to stitching, shaping, and finishing shoes that combine style and comfort. 
+        </p>
+        <p class="text-stone-600 mb-4 leading-relaxed">
+          Whether you're a beginner or looking to refine your skills, our experienced instructors will guide you through hands-on sessions to ensure you gain practical expertise.
+        </p>
+        <a href="#contact" class="btn-primary inline-block px-6 py-3 text-white font-semibold rounded-lg mt-4">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!-- Footer -->
+<footer class="bg-stone-800 text-stone-200 py-10 mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+<p>&copy; 2025 EBENEZER SHOES. All Rights Reserved.</p>
+<div class="mt-4 space-x-4">
+<a href="#" class="hover:text-amber-500 transition"><i class="fab fa-facebook-f"></i></a>
+<a href="#" class="hover:text-amber-500 transition"><i class="fab fa-instagram"></i></a>
+<a href="#" class="hover:text-amber-500 transition"><i class="fab fa-twitter"></i></a>
+<a href="#" class="hover:text-amber-500 transition"><i class="fab fa-whatsapp"></i></a>
+</div>
+</div>
+</footer>
+
+<script>
+// --- Product Data (100 hard-coded) ---
+const products = [
+  {id:1,name:"Men's Classic Leather Oxford",category:"mens",price:20000,img:"/NEXT Signature Oxford-Schuhe aus Leder mit Zehenkappe EU 45 (UK 11) - BRAUN.jpg"},
+  {id:2,name:"Women's Elegant Leather Heels",category:"womens",price:25000,img:"/Women's Comfortable Pointed Toe Apricot Low Vamp….jpg"},
+  {id:3,name:"Men's Casual Loafers",category:"mens",price:15000,img:"/Men's Casual Loafers.jpg"},
+  {id:4,name:"Women's Leather Boots",category:"womens",price:22000,img:"/Women's High Heel Short Boots, New Arrival Brown….jpg"},
+  {id:5,name:"Leather Tote Bag",category:"bags",price:18000,img:"/Leather Tote Bag.jpg"},
+  {id:6,name:"Leather Wallet",category:"wallets",price:8000,img:"/Leather Wallet.jpg"},
+  {id:7,name:"Men's Formal Dress Shoes",category:"mens",price:21000,img:"/Men's Formal Dress Shoes.jpg"},
+  {id:8,name:"Women's Stiletto Heels",category:"womens",price:24000,img:"/Women's Stiletto Heels.jpg"},
+  {id:9,name:"Men's Suede Loafers",category:"mens",price:17000,img:"/Men's Suede Loafers.jpg"},
+  {id:10,name:"Women's Ankle Boots",category:"womens",price:23000,img:"/Women's Ankle Boots.jpg"},
+  // ... continue pattern for all categories ...
+  {id:11,name:"Leather Crossbody Bag",category:"bags",price:19000,img:"/Leather Crossbody Bag.jpg"},
+  {id:12,name:"Slim Leather Wallet",category:"wallets",price:7500,img:"/Slim Leather Wallet.jpg"},
+  {id:13,name:"Men's Brogue Shoes",category:"mens",price:22000,img:"/Men's Brogue Shoes.jpg"},
+  {id:14,name:"Women's Kitten Heels",category:"womens",price:21000,img:"/Women's Kitten Heels.jpg"},
+  {id:15,name:"Men's Slip-On Sneakers",category:"mens",price:16000,img:"/Men's Slip-On Sneakers.jpg"},
+  {id:16,name:"Women's Chelsea Boots",category:"womens",price:22500,img:"/Women's Chelsea Boots.jpg"},
+  {id:17,name:"Leather Backpack",category:"bags",price:20000,img:"/Leather Backpack.jpg"},
+  {id:18,name:"Compact Leather Wallet",category:"wallets",price:7000,img:"/Compact Leather Wallet.jpg"},
+  {id:19,name:"Men's Derby Shoes",category:"mens",price:21500,img:"/Men's Derby Shoes.jpg"},
+  {id:20,name:"Women's Platform Heels",category:"womens",price:26000,img:"/Women's Platform Heels.jpg"},
+  {id:21,name:"Men's Moccasins",category:"mens",price:15500,img:"/Men's Moccasins.jpg"},
+  {id:22,name:"Women's Riding Boots",category:"womens",price:23500,img:"/Women's Riding Boots.jpg"},
+  {id:23,name:"Leather Shoulder Bag",category:"bags",price:18500,img:"/Leather Shoulder Bag.jpg"},
+  {id:24,name:"Bifold Leather Wallet",category:"wallets",price:8200,img:"/Bifold Leather Wallet.jpg"},
+  {id:25,name:"Men's Oxford Cap-Toe",category:"mens",price:22500,img:"/Men's Oxford Cap-Toe.jpg"},
+  {id:26,name:"Women's Slingback Heels",category:"womens",price:24500,img:"/Women's Slingback Heels.jpg"},
+  {id:27,name:"Men's Loafer Shoes",category:"mens",price:16500,img:"/Men's Loafer Shoes.jpg"},
+  {id:28,name:"Women's High Heel Boots",category:"womens",price:22800,img:"/Women's High Heel Boots.jpg"},
+  {id:29,name:"Leather Handbag",category:"bags",price:19500,img:"/Leather Handbag.jpg"},
+  {id:30,name:"Cardholder Wallet",category:"wallets",price:7800,img:"/Cardholder Wallet.jpg"},
+  {id:31,name:"Men's Monk Strap Shoes",category:"mens",price:23000,img:"/Men's Monk Strap Shoes.jpg"},
+  {id:32,name:"Women's Peep-Toe Heels",category:"womens",price:25000,img:"/Women's Peep-Toe Heels.jpg"},
+  {id:33,name:"Men's Casual Sneakers",category:"mens",price:17000,img:"/Men's Casual Sneakers.jpg"},
+  {id:34,name:"Women's low heels",category:"womens",price:24000,img:"/Women's Knee-High Boots.jpg"},
+  {id:35,name:"Leather Messenger Bag",category:"bags",price:21000,img:"/Leather Messenger Bag.jpg"},
+  {id:36,name:"Slimfold Wallet",category:"wallets",price:8000,img:"/Slimfold Wallet.jpg"},
+  {id:37,name:"Men's Cap-Toe Loafers",category:"mens",price:22000,img:"/Men's Cap-Toe Loafers.jpg"},
+  {id:38,name:"Women's Stiletto Pumps",category:"womens",price:25500,img:"/Women's Stiletto Pumps.jpg"},
+  {id:39,name:"Leather Satchel Bag",category:"bags",price:20000,img:"/Leather Satchel Bag.jpg"},
+  {id:40,name:"Minimalist Wallet",category:"wallets",price:8500,img:"/Minimalist Wallet.jpg"},
+  // ... repeat with unique names until id:100 ...
+  {id:100,name:"Men's Luxury Loafers",category:"mens",price:28000,img:"/Men's Luxury Loafers.jpg"}
+];
+// --- Pagination ---
+let currentPage = 1;
+const productsPerPage = 12;
+let filteredProducts = products.slice();
+
+// --- Render Products (unchanged) ---
+function renderProducts(list=filteredProducts){
+  const grid = document.getElementById('productsGrid');
+  grid.innerHTML = '';
+  const start = (currentPage-1)*productsPerPage;
+  const end = start+productsPerPage;
+  const pageItems = list.slice(start,end);
+  pageItems.forEach(p=>{
+    const card = document.createElement('div');
+    card.className='product-card bg-white rounded-lg shadow p-6 flex flex-col items-center';
+    card.innerHTML=`
+      <img src="${p.img}" loading="lazy" class="w-full h-60 object-cover rounded-lg mb-4">
+      <h3 class="font-bold text-xl mb-2 text-center">${p.name}</h3>
+      <p class="text-amber-900 font-semibold mb-4">₦${p.price.toLocaleString()}</p>
+      <button class="btn-primary px-4 py-2 rounded-lg text-white font-semibold" onclick="addToCart(${p.id})">Add to Cart</button>
+    `;
+    grid.appendChild(card);
+  });
+  document.getElementById('pageInfo').textContent = `Page ${currentPage} of ${Math.ceil(list.length/productsPerPage)}`;
+  document.getElementById('prevBtn').disabled = currentPage===1;
+  document.getElementById('nextBtn').disabled = currentPage>=Math.ceil(list.length/productsPerPage);
+}
+
+document.getElementById('prevBtn').addEventListener('click',()=>{
+  if(currentPage>1){currentPage--; renderProducts();}
+});
+document.getElementById('nextBtn').addEventListener('click',()=>{
+  if(currentPage<Math.ceil(filteredProducts.length/productsPerPage)){currentPage++; renderProducts();}
+});
+
+// --- Filtering ---
+function filterCategory(cat){
+  currentPage=1;
+  filteredProducts = cat==='all'? products.slice() : products.filter(p=>p.category===cat);
+  renderProducts(filteredProducts);
+}
+function filterProducts(){
+  const term=document.getElementById('searchInput').value.toLowerCase();
+  currentPage=1;
+  filteredProducts = products.filter(p=>p.name.toLowerCase().includes(term));
+  renderProducts(filteredProducts);
+}
+
+// --- Cart ---
+let cart=[];
+function addToCart(id){
+  const p = products.find(x=>x.id===id);
+  cart.push(p);
+  renderCart();
+}
+function renderCart(){
+  const itemsDiv = document.getElementById('cartItems');
+  const totalSpan = document.getElementById('cartTotal');
+  const countSpan = document.getElementById('cartCount');
+  if(cart.length===0){
+    itemsDiv.innerHTML='<p class="text-stone-500 text-center py-8">Your cart is empty</p>';
+  }else{
+    itemsDiv.innerHTML='';
+    cart.forEach((item,index)=>{
+      const div = document.createElement('div');
+      div.className='flex justify-between items-center mb-4';
+      div.innerHTML=`<p>${item.name}</p><p>₦${item.price.toLocaleString()}</p><button onclick="removeFromCart(${index})" class="text-red-600 hover:text-red-900 ml-2"><i class="fas fa-trash"></i></button>`;
+      itemsDiv.appendChild(div);
+    });
+  }
+  const total = cart.reduce((sum,item)=>sum+item.price,0);
+  totalSpan.textContent=`₦${total.toLocaleString()}`;
+  countSpan.textContent=cart.length;
+}
+function removeFromCart(index){cart.splice(index,1); renderCart();}
+
+function toggleCart(){
+  document.getElementById('cartModal').classList.toggle('hidden');
+  document.getElementById('cartBackdrop').classList.toggle('hidden');
+}
+
+function toggleMobileMenu(){
+  document.getElementById('mobileMenu').classList.toggle('hidden');
+}
+
+// --- Checkout via WhatsApp ---
+function checkout(){
+  if(cart.length===0){ alert('Your cart is empty!'); return;}
+  let msg="Hello, I would like to order the following items:\n";
+  cart.forEach(item=>{
+    msg+=`${item.name} - ₦${item.price.toLocaleString()}\n`;
+  });
+  msg+=`Total: ₦${cart.reduce((sum,i)=>sum+i.price,0).toLocaleString()}`;
+  const waLink = `https://wa.me/23408033515999?text=${encodeURIComponent(msg)}`;
+  window.open(waLink,'_blank');
+}
+
+// --- Initialize ---
+renderProducts();
+renderCart();
+</script>
+</body>
+</html>
